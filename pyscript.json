@@ -1,0 +1,7 @@
+
+{
+    "files": {
+        "./hangman_words.py": "./hangman_words.py",
+        "./hangman_art.py": "./hangman_art.py"
+    }
+}
